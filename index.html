@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Excavadora</title>
+</head>
+
+<body style="margin: 0; padding: 0;">
+    <div id="canvas-container" style="width: 100vw; height: 100vh; position: relative;"></div>
+    <div
+        style="position: absolute; top: 20px; left: 20px; background: lavenderblush; padding: 10px; display: flex; flex-direction: column; font-size: 16px;">
+        <div style="font-size: 20px; padding-bottom: 5px; font-weight: bold;">
+            Controles de la Excavadora
+        </div>
+        <div>
+            Avanzar / Retroceder: w / s
+        </div>
+        <div>
+            Izquierda / Derecha: a / d
+        </div>
+        <div>
+            Girar Cabina: q / e
+        </div>
+        <div>
+            Girar primer brazo: 1 / 2
+        </div>
+        <div>
+            Girar segundo brazo: 3 / 4
+        </div>
+        <div>
+            Girar cuchara: 5 / 6
+        </div>
+    </div>
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>
